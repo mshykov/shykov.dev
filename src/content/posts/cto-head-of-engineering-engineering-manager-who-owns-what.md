@@ -30,8 +30,9 @@ Director, VP and the architects, based on 47 more posts.
   responsibilities on their own hands-on work (59%). Engineering Managers almost none (5%).
   Then it rises again: 11% for a Head of Engineering and 25% for a CTO, almost entirely in
   small companies.
-- **"Head of Engineering" and "CTO" are each two different jobs.** In a startup they are
-  player-coaches who still write code. In a large company they lead leaders and do not.
+- **"Head of Engineering" and "CTO" are each two different jobs:** the player-coach who still
+  writes code, and the leader of leaders who does not. For a CTO, company size mostly tells you
+  which. For a Head of Engineering, [it barely does](/blog/engineering-roles-by-company-size).
 - **The Engineering Manager job is tactics.** 71% of the listed responsibilities are about
   how the team works: people, hiring, delivery, process.
 - **The other titles fit around the staircase.** Team Lead is an EM who still codes, Tech Lead
@@ -89,7 +90,8 @@ Three honest limits. First, a job post describes what a company *says* it wants,
 person ends up doing. Second, the sorting is mine; another reader would land a few points
 differently. The samples are small, so read the numbers as direction, not as proof. Third, the
 samples differ by company size: 4 of the 14 CTO posts come from companies of up to 50 people, and
-none of the EM posts do. Company size moves every level, and that is my next article.
+none of the EM posts do. I tested how company size moves each level in
+[a follow-up with a larger sample](/blog/engineering-roles-by-company-size).
 
 ## The strategy staircase holds
 
@@ -130,12 +132,15 @@ codebase as part of the job. One London startup is explicit: its EM is "not a ha
 lead position." An Amsterdam payments company: "not a hands-on coding role, but it is a technical
 one."
 
-Then the curve rises, and company size explains almost all of it. In leadership posts from
-companies with up to 50 people, the person's own hands-on work averages about 43% of the listed
-responsibilities. In leadership posts from companies with more than 1,000 people, it is about 3%.
+Then the curve rises, and for CTOs company size explains most of it. In CTO and Head of Engineering
+posts from companies with up to 50 people, the person's own hands-on work averages about 25% of the
+listed responsibilities. In companies with more than 1,000 people, it is about 2%.
 
-So "does a CTO write code?" has a clear answer from this sample: in a startup, yes, often more
-than half the job. In a company of thousands, no.
+*Corrected on 11 November 2026. This section first said about 43% and about 3%. The 43% came from 7
+posts, 4 of them very early-stage CTO roles. [With 15 posts](/blog/engineering-roles-by-company-size) it is about 25%.*
+
+So "does a CTO write code?" has a clear answer from this sample: in a very early startup, yes, often
+more than half the job. In a company of thousands, no.
 
 ## Two jobs called Head of Engineering
 
@@ -147,7 +152,9 @@ hands-on" in the first year. A London martech company: "roughly half your time i
 
 **The leader of leaders.** Several teams through engineering managers or team leads, 20 to 50
 engineers, a larger company, reports to a CTO or a VP. Zalando, Adyen, Riverty and Centric
-Software all describe this version, and none of them asks for production coding.
+Software all describe this version, and none of them asks for production coding. A
+[larger sample](/blog/engineering-roles-by-company-size) later showed both versions at every company size, so size alone won't tell
+you which one a post describes.
 
 One more pattern: in 6 of the 20 posts there is no CTO above the Head of Engineering at all. The
 Head reports to the CEO, the founders or the COO. In those companies, the Head *is* the top of

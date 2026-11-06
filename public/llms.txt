@@ -24,6 +24,7 @@ engineering management, and links to those products.
 - Job Search as an Engineering Manager: My First Month in Numbers (channels, response times, month-two plan): https://shykov.dev/blog/engineering-manager-job-search-first-month
 - From CTO to Senior Engineer: Who Owns What in Engineering? (115 job posts; Team Lead, Tech Lead, Staff, Director, VP, architects): https://shykov.dev/blog/cto-head-of-engineering-engineering-manager-who-owns-what
 - Lisbon vs Madrid for an Engineering Manager: Jobs, Language and Life After Two Years in Each (42 job posts, language, salaries, rent): https://shykov.dev/blog/lisbon-vs-madrid-engineering-manager
+- Does Company Size Change the Job? From CTO to Senior Engineer in 92 Job Posts (who still codes, reporting lines, by company size): https://shykov.dev/blog/engineering-roles-by-company-size
 
 ## Projects
 
