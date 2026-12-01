@@ -10,6 +10,7 @@ import growthSource from './posts/engineering-manager-engineer-growth.md?raw';
 import jobSearchSource from './posts/engineering-manager-job-search-first-month.md?raw';
 import whoOwnsWhatSource from './posts/cto-head-of-engineering-engineering-manager-who-owns-what.md?raw';
 import lisbonMadridSource from './posts/lisbon-vs-madrid-engineering-manager.md?raw';
+import cardHardPartSource from './posts/the-card-was-never-the-hard-part.md?raw';
 
 const posts = createPostIndex([
   parsePostSource(engineerChangelogSource),
@@ -22,6 +23,7 @@ const posts = createPostIndex([
   parsePostSource(jobSearchSource),
   parsePostSource(whoOwnsWhatSource),
   parsePostSource(lisbonMadridSource),
+  parsePostSource(cardHardPartSource),
 ]) as readonly BlogPost[];
 
 export const getAllPosts = (): BlogPost[] => [...posts];
